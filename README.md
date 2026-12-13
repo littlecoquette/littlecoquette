@@ -1,5 +1,5 @@
 ## wipe away my tears
-![Описание](https://github.com/user-attachments/assets/78d38ac3-9479-41b4-a0c4-55135d824e90)
+![Описание](https://github.com/user-attachments/assets/29c74ab1-8f49-4567-8df6-8cc6fc672d27)
 <!--
 **littlecoquette/littlecoquette** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
