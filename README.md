@@ -1,4 +1,5 @@
-## wipe away my tears
+## ⁝⁝   𝇃𝇃 ִ࿔ 𝗜𝘁'𝘀 𝟕 𝗽𝗺. 𓈃
+▯𝗗𝗶𝗱 𝘆𝗼𝘂 𝗵𝘂𝗴 𝘆𝗼𝘂𝗿 𝗰𝗵𝗶𝗹𝗱 𝘁𝗼𝗱𝗮𝘆? 𝇃𝇃𝅄 ࣪ ִ
 ![Описание](https://github.com/user-attachments/assets/29c74ab1-8f49-4567-8df6-8cc6fc672d27)
 <!--
 **littlecoquette/littlecoquette** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
