@@ -1,6 +1,5 @@
 ## ⁝⁝   𝇃𝇃 ִ࿔ <img src="https://github.com/user-attachments/assets/1c67cb53-8301-45b8-9686-cf6576e68d1f" width="24">𝘁'𝘀 𝟕 𝗽𝗺. 𓈃
-▯<img src="https://github.com/user-attachments/assets/228700d7-8db4-4309-ab43-95705b631de1" width="24">𝗶𝗱 𝘆𝗼𝘂 𝗵𝘂𝗴 𝘆𝗼𝘂𝗿 𝗰𝗵𝗶𝗹𝗱 𝘁𝗼𝗱𝗮𝘆<img src="https://github.com/user-attachments/assets/d06038db-d922-4878-9ed9-337a450b564e" width="30"> 𝇃𝇃𝅄 ࣪ ִ
-<img src="https://github.com/user-attachments/assets/29c74ab1-8f49-4567-8df6-8cc6fc672d27" width="100">
+▯<img src="https://github.com/user-attachments/assets/228700d7-8db4-4309-ab43-95705b631de1" width="24">𝗶𝗱 𝘆𝗼𝘂 𝗵𝘂𝗴 𝘆𝗼𝘂𝗿 𝗰𝗵𝗶𝗹𝗱 𝘁𝗼𝗱𝗮𝘆<img src="https://github.com/user-attachments/assets/d06038db-d922-4878-9ed9-337a450b564e" width="48"> 𝇃𝇃𝅄 ࣪ ִ <img src="https://github.com/user-attachments/assets/4c31ec88-da6d-4547-8e65-9c19968150a9" width="50">
 ![Описание](https://github.com/user-attachments/assets/29c74ab1-8f49-4567-8df6-8cc6fc672d27)
 <!--
 **littlecoquette/littlecoquette** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
