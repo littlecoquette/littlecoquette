@@ -3,6 +3,7 @@
 
 <img src="https://github.com/user-attachments/assets/901a48fb-2a15-4fb0-94a0-377d22e27194" width="22">
 𝗘𝗦𝗙𝗝  𝘀𝗼/𝘀𝘅𝟗𝘀𝗽𝟐𝘀𝘅𝟕  𝟗𝘄𝟏  𝗙𝗘𝗟𝗩   𝗘𝗦𝗘   𝘀𝗮𝗻𝗴-𝗺𝗲𝗹   𝗥𝗘   [𝗦]𝗟𝗼/𝗔/𝗶 𝗻𝗲𝘂𝘁𝗿𝗮𝗹 𝗴𝗼𝗼𝗱
+
 ![Описание](https://github.com/user-attachments/assets/29c74ab1-8f49-4567-8df6-8cc6fc672d27)
 <!--
 **littlecoquette/littlecoquette** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
