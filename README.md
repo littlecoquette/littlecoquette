@@ -1,5 +1,5 @@
 ## ⁝⁝   𝇃𝇃 ִ࿔ <img src="https://github.com/user-attachments/assets/1c67cb53-8301-45b8-9686-cf6576e68d1f" width="24">𝘁'𝘀 𝟕 𝗽𝗺. 𓈃
-▯<img src="https://github.com/user-attachments/assets/228700d7-8db4-4309-ab43-95705b631de1" width="24">𝗶𝗱 𝘆𝗼𝘂 𝗵𝘂𝗴 𝘆𝗼𝘂𝗿 𝗰𝗵𝗶𝗹𝗱 𝘁𝗼𝗱𝗮𝘆<img src="https://github.com/user-attachments/assets/161f86bf-08f1-4ed6-bb93-6db88061ba3f" width="30"> 𝇃𝇃𝅄 ࣪ ִ
+▯<img src="https://github.com/user-attachments/assets/228700d7-8db4-4309-ab43-95705b631de1" width="24">𝗶𝗱 𝘆𝗼𝘂 𝗵𝘂𝗴 𝘆𝗼𝘂𝗿 𝗰𝗵𝗶𝗹𝗱 𝘁𝗼𝗱𝗮𝘆<img src="https://github.com/user-attachments/assets/3ba30712-4603-4e40-86c6-da4623fe3a20" width="30"> 𝇃𝇃𝅄 ࣪ ִ
 <img src="https://github.com/user-attachments/assets/29c74ab1-8f49-4567-8df6-8cc6fc672d27" width="100">
 ![Описание](https://github.com/user-attachments/assets/29c74ab1-8f49-4567-8df6-8cc6fc672d27)
 <!--
