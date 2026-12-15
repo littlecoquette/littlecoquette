@@ -1,4 +1,4 @@
-## ⁝⁝   𝇃𝇃 ִ࿔ <img src="https://github.com/user-attachments/assets/4b5e9a6c-9686-4c6b-a45d-16e11931f7ea" width="48">𝘁'𝘀 𝟕 𝗽𝗺. 𓈃
+## ⁝⁝   𝇃𝇃 ִ࿔ <img src="https://github.com/user-attachments/assets/4b5e9a6c-9686-4c6b-a45d-16e11931f7ea" width="28">𝘁'𝘀 𝟕 𝗽𝗺. 𓈃
 ▯𝗗𝗶𝗱 𝘆𝗼𝘂 𝗵𝘂𝗴 𝘆𝗼𝘂𝗿 𝗰𝗵𝗶𝗹𝗱 𝘁𝗼𝗱𝗮𝘆? 𝇃𝇃𝅄 ࣪ ִ
 <img src="https://github.com/user-attachments/assets/29c74ab1-8f49-4567-8df6-8cc6fc672d27" width="100">
 ![Описание](https://github.com/user-attachments/assets/29c74ab1-8f49-4567-8df6-8cc6fc672d27)
